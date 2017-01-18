@@ -37,5 +37,6 @@ SinoSDK 主要是通过SinoSDK.framework方式进行集成。
 	public final static int SC_AUTH_ERROR = 0x10;//鉴权失败
 	public final static int SC_BLUETOOTH_PAIR_ERROR = 0x11;//配对失败
 	public final static int SC_UNDEFINED_ERROR = 0xFF;//未知错误
+	test
 
 
