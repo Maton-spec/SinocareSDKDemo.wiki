@@ -1,9 +1,9 @@
-# 1. SinoSDK说明
-SinoSDK 是三诺生物传感股份有限公司的蓝牙血糖仪连接的SDK。
+# 1. SinocareSDK说明
+SinocareSDK 是三诺生物传感股份有限公司的蓝牙血糖仪连接的SDK。
 
 ## 1.1 文件说明
 
-SinoSDK 主要是通过SinoSDK.framework方式进行集成。
+SinocareSDK 主要是通过lib sn_care_sdk.jar方式提供给第三发。
 
 ## 1.2 手机设备的Android系统版本和蓝牙版本要求
 安稳+air版，需要SinoSDK 支持android 4.3及以上操作系统，支持蓝牙4.0，支持ble
@@ -46,12 +46,12 @@ ACCESS_COARSE_LOCATION (必须) 允许应用程序访问设备位置。
 
 ## 2.5 填写服务和key
  填写服务，填写AccessKey和填写SecretKey;
-<service
+**<service
        android:name="com.sinocare.bluetoothle.SN_BluetoothLeService"
        android:enabled="true" >
 <meta-data android:name="AccessKey" android:value="888"></meta-data>
 <meta-data android:name="SecretKey" android:value="888"></meta-data>
-  </service>
+  </service>**
 其中AccessKey 和 SecretKey 为SDK权限访问相关的Key
 服务为蓝牙相关的服务，包名固定为com.sinocare.bluetoothle.SN_BluetoothLeService 
 
