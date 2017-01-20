@@ -155,3 +155,5 @@ ACCESS_COARSE_LOCATION (必须)    用于允许应用程序访问设备位置。
         问题分析：initSDK(context, ProtocolVersion.WL_1,false);初始化 设置协议不正确
      3、问题: 蓝牙搜索到设备
         问题分析 ：蓝牙未打开
+     4、其他问题：
+       请联系三诺工程师；或者私信；
