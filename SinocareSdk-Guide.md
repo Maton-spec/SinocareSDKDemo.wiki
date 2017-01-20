@@ -7,7 +7,9 @@ SinocareSDK 主要是通过lib sn_care_sdk.jar方式提供给第三发。
 
 ## 1.2 手机设备的Android系统版本和蓝牙版本要求
 安稳+air版，需要SinocareSDK支持android 4.3及以上操作系统，支持蓝牙4.0，支持ble
+
 蓝牙WL-1血糖仪（微信版）,需要SinocareSDK支持android 4.0及以上操作系统，支持蓝牙3.0
+
 蓝牙WL-1血糖仪（直连版），需要SinocareSDK支持android 4.0及以上操作系统，支持蓝牙3.0或许蓝牙4.0 ble
 
 # 2. 集成方法
