@@ -46,12 +46,13 @@ ACCESS_COARSE_LOCATION (必须) 允许应用程序访问设备位置。
 
 ## 2.5 填写服务和key
  填写服务，填写AccessKey和填写SecretKey;
-**<service
+
+`<service
        android:name="com.sinocare.bluetoothle.SN_BluetoothLeService"
        android:enabled="true" >
 <meta-data android:name="AccessKey" android:value="888"></meta-data>
 <meta-data android:name="SecretKey" android:value="888"></meta-data>
-  </service>**
+  </service>`
 其中AccessKey 和 SecretKey 为SDK权限访问相关的Key
 服务为蓝牙相关的服务，包名固定为com.sinocare.bluetoothle.SN_BluetoothLeService 
 
