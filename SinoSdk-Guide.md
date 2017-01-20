@@ -57,6 +57,10 @@ ACCESS_COARSE_LOCATION (必须)    用于允许应用程序访问设备位置。
 其中AccessKey 和 SecretKey 为SDK权限访问相关的Key
 服务为蓝牙相关的服务，包名固定为com.sinocare.bluetoothle.SN_BluetoothLeService 
 
+## 2.6 接入场景
+
+### 2.6.1 鉴权过程
+
 # 3.接口说明
 
 # 4. 血糖仪的错误码和状态码
@@ -72,7 +76,7 @@ ACCESS_COARSE_LOCATION (必须)    用于允许应用程序访问设备位置。
 	public final static int SC_MC_BLUETOOTH_CONNECT_FAILURE = 0x07;//蓝牙连接失败
 	public final static int SC_MC_BLUETOOTH_DISCONNECTED = 0x08;//蓝牙连接断开连接
 
-## 4.3 SinoSDK错误码
+## 4.3 SinocareSDK错误码
 	public final static int  SC_LOW_POWER = 0x01;//E-1 电力不足
 	public final static int  SC_OVER_RANGED_TEMPERATURE = 0x02;//E-2 超过仪器测试温度范围
 	public final static int  SC_ERROR_OPERATE = 0x03;//E-3 错误操作
