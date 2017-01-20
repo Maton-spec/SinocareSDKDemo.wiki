@@ -60,7 +60,7 @@ ACCESS_COARSE_LOCATION (必须)    用于允许应用程序访问设备位置。
 ## 2.6 接入场景
 
 ### 2.6.1 鉴权过程
-
+![](https://github.com/sinocare/SinocareSDKDemo/blob/master/uml/1.png)
 # 3.接口说明
 
 # 4. 血糖仪的错误码和状态码
