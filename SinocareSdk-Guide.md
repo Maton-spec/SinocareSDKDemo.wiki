@@ -107,7 +107,14 @@ ACCESS_COARSE_LOCATION (必须)    用于允许应用程序访问设备位置。
 
     数据返回接口 currentPackage 为当前包，totalPackages为总包，每包的数据量通过
     datas.size 获取。
-## 3.7广播监听状态变化
+## 3.8 时间校正
+    setMCTime(Date date, SC_TimeSetCmdCallBack timeCallback)
+    设置后血糖仪的当前时间将通过timeCallback.onTimeSetCmdFeedback回调返回。
+## 3.9 设置验证码
+    modifyCode(byte code, SC_ModifyCodeSetCmdCallBack modifyCodeBack)
+    验证码的取值范围为2-40，设置后血糖仪的当前时间将通过modifyCodeBack.onModifyCodeCmdFeedback回调返回。
+    trividia和WL_WEIXIN_BLE类型的血糖仪不支持该接口。
+## 3.10广播监听状态变化
     //广播监听SDK ACTION
 	private final BroadcastReceiver mBtReceiver = new BroadcastReceiver() {
 		@Override
