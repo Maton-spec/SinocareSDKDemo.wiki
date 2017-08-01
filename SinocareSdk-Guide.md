@@ -52,8 +52,8 @@ ACCESS_COARSE_LOCATION (必须)    用于允许应用程序访问设备位置。
     <service
        android:name="com.sinocare.bluetoothle.SN_BluetoothLeService"
        android:enabled="true" >
-     <meta-data android:name="AccessKey" android:value="888"></meta-data>
-    <meta-data android:name="SecretKey" android:value="888"></meta-data>
+     <meta-data android:name="AccessKey" android:value="分配给贵公司的accessKey"></meta-data>
+    <meta-data android:name="SecretKey" android:value="分配给贵公司的SecretKey"></meta-data>
      </service>
 
 其中AccessKey 和 SecretKey 为SDK权限访问相关的Key
@@ -74,6 +74,7 @@ ACCESS_COARSE_LOCATION (必须)    用于允许应用程序访问设备位置。
 # 3.接口说明
 
 ## 3.1 初始化SDK
+在app启动时，application中
     initSDK(context, ProtocolVersion.WL_1,false);//不使用4.0
     // initSDK(context, ProtocolVersion.WL_1);//双模 手机支持BLE 使用BLE方式
     context 为当前activity的上下文;
